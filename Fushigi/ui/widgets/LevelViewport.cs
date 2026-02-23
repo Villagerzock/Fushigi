@@ -1091,9 +1091,11 @@ namespace Fushigi.ui.widgets
                 {
                     var primaryActor = mEditContext.GetSelectedObjects<CourseActor>()
     .FirstOrDefault(actor => actor.mStartingTrans == selectedMedianStartPos.GetValueOrDefault());
-
+                    
                     if (primaryActor != null)
                     {
+                        // To Do at home: Add Drag to Resize
+                        
                         Vector3 posVec = ScreenToWorld(ImGui.GetMousePos());
                         posVec -= ScreenToWorld(ImGui.GetIO().MouseClickedPos[0]) - primaryActor.mStartingTrans;
                         if (!ImGui.GetIO().KeyShift)
